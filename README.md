@@ -43,6 +43,18 @@ The objective of this project was to observe and map the attack patterns on a vu
 - I observed the change in cyber attacks on the VM over the next 24 Hours.
 
 ## Attack Maps pre-Security Hardening
+This Attack Map demonstrates a vulnerable VM with Windows Firewall turned off and Network Security Group (NSG) configured open, as it allowed outbound malicious traffic to interact with the VM. This visualisation of the VM demonstrates the importance of proper configuration of NSG and Windows Firewall, as all captured data was within a period of 96 hours.
 ![](https://github.com/Flamearrows/Azure-Honey-Net-SOC/blob/77e18b5a796e278537febc9f4caa7ffd1e7299ce/Windows%20VM.png)
 
+## Attack Maps post-Hardening
+> TBA.
 
+## Metrics pre-Security Hardening
+------------------------------------
+|          Metric          | Count |
+|--------------------------|-------|
+|SecurityEvent (Windows VM)| 11724 |
+------------------------------------
+
+## Metrics post-Security Hardening
+> TBA.
